@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About — DORCAS 3D</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--primary:#2575fc;--secondary:#6a11cb;--accent:#fff;--muted:#f7f9ff}
+    *{box-sizing:border-box;font-family:"Poppins",sans-serif}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:#fff;color:#111}
+    .nav{position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;padding:12px 20px;color:#fff;background:linear-gradient(135deg,#6a11cb,#2575fc);box-shadow:0 8px 24px rgba(20,20,50,0.08)}
+    nav a{color:#fff;margin:0 10px;text-decoration:none;font-weight:600}
+    .container{max-width:1100px;margin:28px auto;padding:0 18px}
+    .hero{background:linear-gradient(135deg,#6a11cb,#2575fc);color:#fff;padding:42px;border-radius:14px;display:flex;gap:24px;align-items:center;flex-wrap:wrap;animation:fadeInUp .7s both}
+    .hero img{width:160px;height:160px;border-radius:14px;object-fit:cover;box-shadow:0 20px 40px rgba(16,24,80,0.09);animation:rotateLogo 12s linear infinite}
+    .hero .bio{max-width:700px}
+    h2{margin:0 0 8px;font-size:28px}
+    p{margin:0 0 12px;color:rgba(255,255,255,0.95)}
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:20px}
+    .card{background:var(--muted);padding:18px;border-radius:12px;box-shadow:0 10px 28px rgba(16,24,80,0.04);transition:transform .25s ease}
+    .card:hover{transform:translateY(-8px)}
+    .card h4{margin:0 0 8px}
+    .foot{margin-top:22px;padding:18px;border-radius:10px;background:rgba(37,117,252,0.06);text-align:center}
+    @keyframes fadeInUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+    @keyframes rotateLogo{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div style="display:flex;align-items:center;gap:12px">
+      <img src="ifeoluwa.jpg" alt="Dorcas logo" style="width:44px;height:44px;border-radius:8px;object-fit:cover">
+      <strong>DORCAS 3D</strong>
+    </div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about me.html">About</a>
+      <a href="Expertise.html">Services</a>
+      <a href="Portfolio.html">Team</a>
+      <a href="Buyer Review.html">Testimonies</a>
+      <a href="contact me.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero" id="about-hero">
+      <img src="ifeoluwa.jpg" alt="Dorcas portrait">
+      <div class="bio">
+        <h2>About Dorcas & the Studio</h2>
+        <p>I’m Dorcas — a passionate 3D product animator dedicated to bringing products to life through realistic visuals and motion design. My work blends creativity, technical skill, and storytelling to help brands showcase products in a visually captivating way.</p>
+        <p>We craft cinematic product visuals — from modeling and realistic texturing to precision lighting, rendering and motion. We serve marketing teams, startups, agencies and e-commerce brands looking to elevate product presentation.</p>
+      </div>
+    </section>
+
+    <section style="margin-top:18px">
+      <h3 style="margin-bottom:8px">Our Approach</h3>
+      <div class="cards" role="list">
+        <div class="card" role="listitem">
+          <h4>Story-first Design</h4>
+          <p>We begin with the story—what the product does, who it’s for, and what detail must shine.</p>
+        </div>
+        <div class="card" role="listitem">
+          <h4>Photoreal Craft</h4>
+          <p>Accurate materials, realistic lighting and physically-based rendering for believable visuals.</p>
+        </div>
+        <div class="card" role="listitem">
+          <h4>Optimised Deliverables</h4>
+          <p>Hero renders, animated loops, product turns and social assets in web and video formats.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="foot" style="margin-top:20px">
+      <p style="margin:0">Ready to transform your product? <a href="contact me.html" style="font-weight:700;color:#2575fc">Get in touch</a></p>
+    </div>
+  </main>
+
+  <footer style="margin-top:36px;padding:20px;background:linear-gradient(135deg,#6a11cb,#2575fc);color:#fff;text-align:center">
+    <small>© DORCAS 3D — About</small>
+  </footer>
+</body>
+</html>

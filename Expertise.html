@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Expertise — DORCAS 3D Services</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--primary:#2575fc;--secondary:#6a11cb;--accent:#fff;--muted:#fbfdff}
+    *{box-sizing:border-box;font-family:"Poppins",sans-serif}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:#fff;color:#111}
+    .nav{position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;padding:12px 20px;color:#fff;background:linear-gradient(135deg,#6a11cb,#2575fc);box-shadow:0 8px 24px rgba(20,20,50,0.08)}
+    nav a{color:#fff;margin:0 10px;text-decoration:none;font-weight:600}
+    .container{max-width:1100px;margin:28px auto;padding:0 18px}
+    h1{font-size:26px;margin:0 0 14px}
+    .services{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+    .service{background:var(--muted);padding:18px;border-radius:12px;box-shadow:0 12px 28px rgba(16,24,80,0.04);transition:transform .25s ease}
+    .service:hover{transform:translateY(-8px)}
+    .service h3{margin:0 0 8px}
+    .service p{margin:0 0 12px;color:#333}
+    .pill{display:inline-block;padding:8px 10px;border-radius:999px;background:linear-gradient(90deg,var(--primary),var(--secondary));color:#fff;font-weight:700}
+    .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+    .btn{padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:700;background:#2575fc;color:#fff;display:inline-block;transition:transform .25s}
+    .btn:hover{transform:translateY(-6px)}
+    @keyframes fadeInUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div style="display:flex;align-items:center;gap:12px">
+      <img src="ifeoluwa.jpg" alt="logo" style="width:36px;height:36px;border-radius:8px">
+      <strong>DORCAS 3D</strong>
+    </div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about me.html">About</a>
+      <a href="Expertise.html">Services</a>
+      <a href="Portfolio.html">Team</a>
+      <a href="Buyer Review.html">Testimonies</a>
+      <a href="contact me.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Expertise — Services in Detail</h1>
+    <p style="max-width:780px;color:#444">I provide end-to-end product visualization and animation: from 3D modelling to photoreal rendering and animated product showcases for marketing and e-commerce.</p>
+
+    <section class="services" aria-label="Services list">
+      <article class="service" style="animation:fadeInUp .6s both">
+        <h3>3D Product Visualization</h3>
+        <p>Photoreal renders and hero stills that present product materials, reflections and finishes accurately.</p>
+        <div class="pill">Rendering</div>
+      </article>
+
+      <article class="service" style="animation:fadeInUp .7s both">
+        <h3>Modeling, Texturing & Lighting</h3>
+        <p>Clean topology, realistic UVs, PBR texturing and studio lighting setups to mimic photography.</p>
+        <div class="pill">PBR</div>
+      </article>
+
+      <article class="service" style="animation:fadeInUp .8s both">
+        <h3>Realistic Rendering & Animation</h3>
+        <p>Animated product turns, explainer animations, and short hero loops ready for social and web.</p>
+        <div class="pill">Animation</div>
+      </article>
+
+      <article class="service" style="animation:fadeInUp .9s both">
+        <h3>Asset Optimization</h3>
+        <p>Optimized exports for web and mobile, compressed frames, and multi-format delivery (MP4, GIF, WebM).</p>
+        <div class="pill">Optimization</div>
+      </article>
+    </section>
+
+    <div class="cta-row">
+      <a class="btn" href="contact me.html">Request Quote</a>
+      <a class="btn" href="Portfolio.html">View Portfolio</a>
+    </div>
+  </main>
+
+  <footer style="margin-top:36px;padding:22px;background:linear-gradient(135deg,#6a11cb,#2575fc);color:#fff;text-align:center">
+    <small>© DORCAS 3D — Expertise</small>
+  </footer>
+</body>
+</html>

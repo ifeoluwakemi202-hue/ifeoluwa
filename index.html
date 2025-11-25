@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>DORCAS 3D — Home & Gallery</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --primary:#2575fc;
+      --secondary:#6a11cb;
+      --accent:#ffffff;
+      --muted:#f4f6fb;
+      --glass: rgba(255,255,255,0.08);
+      --shadow: 0 8px 24px rgba(20,20,50,0.08);
+    }
+    html{scroll-behavior:smooth;}
+    *{box-sizing:border-box;font-family:"Poppins",sans-serif}
+    body{margin:0;color:#111;background:#fff;line-height:1.5}
+    /* Sticky nav */
+    .nav{
+      position:sticky; top:0; z-index:40;
+      backdrop-filter: blur(6px);
+      background: linear-gradient(135deg, rgba(106,17,203,0.95), rgba(37,117,252,0.95));
+      display:flex; align-items:center; justify-content:space-between;
+      padding:12px 20px; color:#fff;
+      box-shadow:var(--shadow);
+    }
+    .logo{display:flex;align-items:center;gap:12px}
+    .logo img{width:48px;height:48px;border-radius:10px;object-fit:cover;
+      animation:float 6s linear infinite;}
+    .logo h1{font-size:18px;margin:0;font-weight:700;letter-spacing:0.2px}
+    nav a{color:rgba(255,255,255,0.95);text-decoration:none;margin:0 10px;font-weight:600}
+    .cta a{background:var(--accent);color:var(--primary);padding:8px 12px;border-radius:8px;text-decoration:none;font-weight:700}
+    .cta a:hover{transform:translateY(-4px);box-shadow:0 10px 30px rgba(37,117,252,0.12)}
+    /* Hero */
+    .hero{
+      background: linear-gradient(135deg,#6a11cb,#2575fc);
+      color:var(--accent);
+      padding:64px 20px;
+      display:flex;gap:32px;align-items:center;justify-content:center;
+      flex-wrap:wrap;
+    }
+    .hero .text{max-width:720px;animation:fadeInUp 800ms ease both;}
+    .hero h2{font-size:34px;margin:0 0 12px;font-weight:700}
+    .hero p{margin:0 0 18px;opacity:0.95}
+    .btn{
+      display:inline-block;background:var(--accent);color:var(--secondary);padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700;
+      box-shadow:var(--shadow);transition:transform .25s ease;
+      animation:btnPop 900ms ease both;
+    }
+    .btn:hover{transform:translateY(-6px) scale(1.02);}
+    .hero .visual{min-width:220px;max-width:360px;text-align:center}
+    .hero .visual img{width:100%;border-radius:16px;box-shadow:var(--shadow);transform-origin:center;animation:zoomIn 700ms both}
+    /* gallery */
+    .section{padding:40px 20px;}
+    .gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px}
+    .card{background:var(--muted);border-radius:12px;overflow:hidden;padding:8px;display:flex;align-items:center;justify-content:center;transition:transform .3s ease,box-shadow .3s ease;}
+    .card img{width:100%;height:160px;object-fit:cover;border-radius:8px;animation:zoomIn 600ms both;transition:transform .4s ease;}
+    .card:hover{transform:translateY(-8px);box-shadow:0 18px 40px rgba(16,24,80,0.09)}
+    .card:hover img{transform:scale(1.08)}
+    /* footer */
+    footer{
+      margin-top:24px;padding:28px 20px;color:#fff;
+      background: linear-gradient(135deg,#6a11cb,#2575fc); text-align:center; animation:fadeIn 700ms both;
+    }
+    footer a{color:rgba(255,255,255,0.95);text-decoration:none;font-weight:600}
+    /* responsiveness */
+    @media(min-width:900px){
+      .hero{padding:80px 40px}
+      .hero h2{font-size:44px}
+    }
+
+    /* animations */
+    @keyframes fadeInUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+    @keyframes btnPop{from{opacity:0;transform:translateY(20px) scale(.98)}to{opacity:1;transform:none}}
+    @keyframes zoomIn{from{opacity:0;transform:scale(.9)}to{opacity:1;transform:scale(1)}}
+    @keyframes float{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @keyframes fadeIn{from{opacity:0}to{opacity:1}}
+  </style>
+</head>
+<body>
+
+  <header class="nav">
+    <div class="logo">
+      <img src="ifeoluwa.jpg" alt="Dorcas logo">
+      <h1>DORCAS 3D</h1>
+    </div>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about me.html">About</a>
+      <a href="Expertise.html">Services</a>
+      <a href="Portfolio.html">Team</a>
+      <a href="Buyer Review.html">Testimonies</a>
+      <a href="contact me.html">Contact</a>
+    </nav>
+
+    <div class="cta">
+      <a href="https://wa.link/5u5gmd" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="text">
+        <h2>High-fidelity 3D product animation that tells your product's story</h2>
+        <p>I’m Dorcas — a 3D product animator who blends creativity, lighting, and realistic rendering to make products shine for marketing, ads, and product visualization.</p>
+        <a class="btn" href="Portfolio.html">See Team & Work</a>
+      </div>
+      <div class="visual">
+        <img src="watchh.PNG" alt="Featured 3D product preview">
+      </div>
+    </section>
+
+    <section class="section">
+      <h3 style="margin:0 0 12px 6px;font-weight:700">Gallery — Product Showcases</h3>
+      <div class="gallery-grid" aria-live="polite">
+        <!-- Watches -->
+        <div class="card"><img src="watchh.PNG" alt="Watch 1"></div>
+        <div class="card"><img src="w3.PNG" alt="Watch 2"></div>
+        <div class="card"><img src="w4.PNG" alt="Watch 3"></div>
+        <div class="card"><img src="w55.PNG" alt="Watch 4"></div>
+        <div class="card"><img src="w6.PNG" alt="Watch 5"></div>
+
+        <!-- Perfume -->
+        <div class="card"><img src="p1.PNG" alt="Perfume 1"></div>
+        <div class="card"><img src="p3.PNG" alt="Perfume 2"></div>
+        <div class="card"><img src="p4.PNG" alt="Perfume 3"></div>
+        <div class="card"><img src="pp.PNG" alt="Perfume 4"></div>
+
+        <!-- Cans / Soda / Supplements -->
+        <div class="card"><img src="c1.PNG" alt="Can 1"></div>
+        <div class="card"><img src="c2.PNG" alt="Can 2"></div>
+        <div class="card"><img src="c3.PNG" alt="Can 3"></div>
+        <div class="card"><img src="s1.PNG" alt="Soda 1"></div>
+        <div class="card"><img src="s2.PNG" alt="Soda 2"></div>
+        <div class="card"><img src="s3.PNG" alt="Soda 3"></div>
+        <div class="card"><img src="sp.jpg" alt="Supplement 1"></div>
+        <div class="card"><img src="sp3.jpg" alt="Supplement 2"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p style="margin:0 0 8px">Want a product animation? <a href="contact me.html">Contact Dorcas</a></p>
+    <small>© DORCAS 3D — Product Portfolio</small>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — DORCAS 3D</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--primary:#2575fc;--secondary:#6a11cb;--accent:#fff;--muted:#fbfdff}
+    *{box-sizing:border-box;font-family:"Poppins",sans-serif}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:#fff;color:#111}
+    .nav{position:sticky;top:0;background:linear-gradient(135deg,#6a11cb,#2575fc);padding:12px 20px;color:#fff;display:flex;align-items:center;justify-content:space-between}
+    nav a{color:#fff;margin:0 10px;text-decoration:none;font-weight:600}
+    .wrap{max-width:980px;margin:28px auto;padding:0 18px}
+    .grid{display:grid;grid-template-columns:1fr;gap:16px}
+    .card{background:#fbfdff;padding:18px;border-radius:12px;box-shadow:0 12px 28px rgba(16,24,80,0.05)}
+    .contact-rows{display:flex;flex-direction:column;gap:12px}
+    .big-cta{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+    .wa-btn{background:linear-gradient(90deg,var(--primary),var(--secondary));color:#fff;padding:12px 16px;border-radius:12px;text-decoration:none;font-weight:700;display:inline-block;transition:transform .25s}
+    .wa-btn:hover{transform:translateY(-6px);box-shadow:0 16px 40px rgba(37,117,252,0.12)}
+    label{display:block;font-weight:600;margin-bottom:6px}
+    input,textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #e6eefc;font-family:"Poppins";outline:none}
+    textarea{min-height:120px}
+    .row{display:grid;grid-template-columns:1fr;gap:12px}
+    @media(min-width:760px){ .grid{grid-template-columns:1fr 380px} .row{grid-template-columns:1fr 1fr} }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div style="display:flex;gap:12px;align-items:center">
+      <img src="ifeoluwa.jpg" alt="logo" style="width:36px;height:36px;border-radius:8px">
+      <strong>DORCAS 3D</strong>
+    </div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about me.html">About</a>
+      <a href="Expertise.html">Services</a>
+      <a href="Portfolio.html">Team</a>
+      <a href="Buyer Review.html">Testimonies</a>
+      <a href="contact me.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <h1>Contact</h1>
+    <p style="color:#444;max-width:780px">Let's talk about your product. Briefly describe the project, timeline and deliverables you need and I'll send a quote.</p>
+
+    <div class="grid" style="margin-top:18px">
+      <div class="card">
+        <form action="#" method="post" onsubmit="alert('This demo form does not submit — please contact via WhatsApp or email.'); return false;">
+          <div class="row">
+            <div>
+              <label for="name">Your name</label>
+              <input id="name" name="name" required placeholder="Jane Doe">
+            </div>
+            <div>
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" required placeholder="name@example.com">
+            </div>
+          </div>
+
+          <div style="margin-top:12px">
+            <label for="project">Project summary</label>
+            <textarea id="project" name="project" placeholder="Describe product, formats needed, deadline..."></textarea>
+          </div>
+
+          <div style="margin-top:12px;display:flex;gap:10px;flex-wrap:wrap">
+            <button class="wa-btn" type="button" onclick="window.open('https://wa.link/5u5gmd','_blank')">Chat on WhatsApp</button>
+            <button type="submit" style="background:#2575fc;color:#fff;padding:10px 14px;border-radius:10px;border:none;font-weight:700">Send message</button>
+          </div>
+        </form>
+      </div>
+
+      <aside class="card">
+        <h3>Quick Contact</h3>
+        <p style="color:#555">WhatsApp: <a href="https://wa.link/5u5gmd" style="color:#2575fc;font-weight:700">Chat now</a></p>
+        <p style="color:#555">Fiverr: <a href="https://www.fiverr.com/s/6Yq1yBP" style="color:#2575fc;font-weight:700">View gigs</a></p>
+
+        <div style="margin-top:16px">
+          <h4 style="margin:0 0 6px">Availability</h4>
+          <p style="margin:0;color:#666">Typically responds within 24 hours for inquiries.</p>
+        </div>
+
+        <div style="margin-top:16px">
+          <h4 style="margin:0 0 6px">Studio Location</h4>
+          <p style="margin:0;color:#666">Remote / Online — global clients welcome.</p>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer style="margin-top:36px;padding:22px;background:linear-gradient(135deg,#6a11cb,#2575fc);color:#fff;text-align:center">
+    <small>© DORCAS 3D — Contact</small>
+  </footer>
+</body>
+</html>

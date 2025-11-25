@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio & Team — DORCAS 3D</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--primary:#2575fc;--secondary:#6a11cb;--muted:#fbfdff}
+    *{box-sizing:border-box;font-family:"Poppins",sans-serif}
+    html{scroll-behavior:smooth}
+    body{margin:0;color:#111;background:#fff}
+    .nav{position:sticky;top:0;background:linear-gradient(135deg,#6a11cb,#2575fc);padding:12px 20px;color:#fff;display:flex;align-items:center;justify-content:space-between}
+    nav a{color:#fff;margin:0 10px;text-decoration:none;font-weight:600}
+    .wrap{max-width:1100px;margin:28px auto;padding:0 18px}
+    h1{margin:0 0 12px}
+    .team-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+    .member{background:#fff;border-radius:12px;padding:14px;text-align:center;box-shadow:0 12px 30px rgba(16,24,80,0.06);transition:transform .25s}
+    .avatar{width:120px;height:120px;border-radius:18px;object-fit:cover;margin:0 auto 10px;animation:zoomIn 500ms both}
+    .member:hover{transform:translateY(-8px)}
+    .role{color:#666;font-size:14px;margin-top:6px}
+    .work-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin-top:18px}
+    .work{border-radius:10px;overflow:hidden;background:#f7f9ff;padding:6px}
+    .work img{width:100%;height:110px;object-fit:cover;transition:transform .4s}
+    .work:hover img{transform:scale(1.08)}
+    @keyframes zoomIn{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:scale(1)}}
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div style="display:flex;gap:12px;align-items:center">
+      <img src="ifeoluwa.jpg" alt="logo" style="width:36px;height:36px;border-radius:8px">
+      <strong>DORCAS 3D</strong>
+    </div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about me.html">About</a>
+      <a href="Expertise.html">Services</a>
+      <a href="Portfolio.html">Team</a>
+      <a href="Buyer Review.html">Testimonies</a>
+      <a href="contact me.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <h1>Portfolio & Team</h1>
+    <p style="color:#444;max-width:820px">Meet the people behind the renders and some featured work. Small teams, big results — our process is collaborative and efficient.</p>
+
+    <section style="margin-top:18px">
+      <div class="team-grid">
+        <div class="member">
+          <img class="avatar" src="ifeoluwa.jpg" alt="Dorcas — Lead Animator">
+          <h3>Dorcas</h3>
+          <div class="role">Lead 3D Product Animator</div>
+          <p style="font-size:14px;color:#555">Specializes in modeling, realistic PBR texturing and story-driven motion design.</p>
+        </div>
+
+        <div class="member">
+          <img class="avatar" src="w3.PNG" alt="Artist — Visuals">
+          <h3>Visual Artist</h3>
+          <div class="role">Lighting & Lookdev</div>
+          <p style="font-size:14px;color:#555">Studio lighting setups and material craft for photorealism.</p>
+        </div>
+
+        <div class="member">
+          <img class="avatar" src="p1.PNG" alt="Compositor">
+          <h3>Post & Compositing</h3>
+          <div class="role">Color & Compositing</div>
+          <p style="font-size:14px;color:#555">Compositing renders and final polish for delivery-ready assets.</p>
+        </div>
+      </div>
+    </section>
+
+    <section style="margin-top:22px">
+      <h3>Selected Work</h3>
+      <div class="work-grid">
+        <div class="work"><img src="watchh.PNG" alt="watch work"></div>
+        <div class="work"><img src="p3.PNG" alt="perfume work"></div>
+        <div class="work"><img src="c1.PNG" alt="can work"></div>
+        <div class="work"><img src="s1.PNG" alt="soda work"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer style="margin-top:36px;padding:22px;background:linear-gradient(135deg,#6a11cb,#2575fc);color:#fff;text-align:center;animation:fadeIn 700ms both">
+    <small>© DORCAS 3D — Portfolio</small>
+  </footer>
+</body>
+</html>

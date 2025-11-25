@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Testimonials — DORCAS 3D</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--primary:#2575fc;--secondary:#6a11cb;--muted:#fbfdff}
+    *{box-sizing:border-box;font-family:"Poppins",sans-serif}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:#fff;color:#111}
+    .nav{position:sticky;top:0;background:linear-gradient(135deg,#6a11cb,#2575fc);padding:12px 20px;color:#fff;display:flex;align-items:center;justify-content:space-between}
+    nav a{color:#fff;margin:0 10px;text-decoration:none;font-weight:600}
+    .wrap{max-width:1000px;margin:28px auto;padding:0 18px}
+    h1{margin:0 0 12px}
+    .test-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+    .testimonial{background:#fbfdff;padding:16px;border-radius:12px;box-shadow:0 12px 28px rgba(16,24,80,0.05);transition:transform .25s}
+    .testimonial:hover{transform:translateY(-8px)}
+    .avatar{width:64px;height:64px;border-radius:10px;object-fit:cover;float:left;margin-right:12px;animation:zoomIn .6s both}
+    .quote{font-style:italic;color:#333}
+    .meta{font-weight:700;color:#2575fc;margin-top:12px}
+    .carousel{display:flex;gap:12px;overflow:auto;padding-bottom:8px}
+    .carousel .testimonial{min-width:320px}
+    @keyframes zoomIn{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:none}}
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div style="display:flex;gap:12px;align-items:center">
+      <img src="ifeoluwa.jpg" alt="logo" style="width:36px;height:36px;border-radius:8px">
+      <strong>DORCAS 3D</strong>
+    </div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about me.html">About</a>
+      <a href="Expertise.html">Services</a>
+      <a href="Portfolio.html">Team</a>
+      <a href="Buyer Review.html">Testimonies</a>
+      <a href="contact me.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <h1>What Buyers Say</h1>
+    <p style="color:#444;max-width:760px">Real feedback from clients and a small selection of success stories.</p>
+
+    <section style="margin-top:18px">
+      <div class="carousel" role="region" aria-label="Client testimonials">
+        <div class="testimonial">
+          <img src="r3.PNG" alt="client pixel" class="avatar">
+          <div class="quote">"The product renders were stunning — exactly the studio quality we needed for launch."</div>
+          <div class="meta">— Sarah, Product Marketing</div>
+        </div>
+
+        <div class="testimonial">
+          <img src="r2.PNG" alt="client pixel" class="avatar">
+          <div class="quote">"Fast turnaround and the animation told our product story perfectly."</div>
+          <div class="meta">— Malik, E-commerce Lead</div>
+        </div>
+
+        <div class="testimonial">
+          <img src="rr.PNG" alt="client pixel" class="avatar">
+          <div class="quote">"Attention to materials and lighting was excellent — boosted conversion on the product page."</div>
+          <div class="meta">— Anna, Creative Director</div>
+        </div>
+      </div>
+    </section>
+
+    <section style="margin-top:18px">
+      <h3>Success Snapshot</h3>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:10px">
+        <div style="background:#f7f9ff;padding:12px;border-radius:10px;text-align:center">
+          <strong>+30%</strong><div style="font-size:13px">Avg conversion lift</div>
+        </div>
+        <div style="background:#f7f9ff;padding:12px;border-radius:10px;text-align:center">
+          <strong>50+</strong><div style="font-size:13px">Products visualized</div>
+        </div>
+        <div style="background:#f7f9ff;padding:12px;border-radius:10px;text-align:center">
+          <strong>5-day</strong><div style="font-size:13px">Avg turnaround (small jobs)</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer style="margin-top:36px;padding:22px;background:linear-gradient(135deg,#6a11cb,#2575fc);color:#fff;text-align:center">
+    <small>© DORCAS 3D — Testimonials</small>
+  </footer>
+</body>
+</html>
